@@ -1,0 +1,60 @@
+ body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ div {
+    background-color: white;
+    height: 500px;
+    width: 400px;
+    border-radius: 60px;
+    border: 2px solid aqua;
+ }
+ p {
+    color: aqua;
+    padding-left: 45%;
+    font-size: 20px;
+    font-weight: bold;
+ }
+
+  input, label {
+    margin-bottom: 20px;
+    margin-left: 40px;
+  }
+    #username, #password {
+    margin-bottom: 60px;
+  }
+   p {
+    margin-bottom: 50px;
+    margin-top: 30px;
+   }
+  input {
+    border: none;
+    border-bottom: 3px solid aqua;
+    outline: none;
+  }
+  #me {
+    margin-right: -25px;
+    position: relative;
+  }
+  #me::before {
+    content: "forgot password ?";
+    color: aqua;
+    position: absolute;
+    left: 1682%;
+    white-space: nowrap;
+  }
+  #Login {
+    background-color: white;
+    color: aqua;
+    border: 2px solid aqua;
+    width: 80%;
+    height: 50px;
+    padding: 20px;
+    margin-left: 40px;
+    margin-top: 40px;
+  }
+  input:focus {
+  transform: translatey(-3px);
+}
